@@ -31,3 +31,4 @@ make run-ios
 * https://wiki.status.im/Make_A_DApp
 * https://wiki.status.im/Clojure_Style_Guide
 * https://github.com/totakke/clojure-style-guide/blob/ja/README.md
+* https://jenkins.status.im/job/status-go/job/status-go-manual/
