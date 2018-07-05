@@ -25,6 +25,7 @@ make run-ios
 * https://github.com/status-im
 * https://github.com/status-im/status-react
 * https://openbounty.status.im/
+* https://openbounty.status.im/app#/activity
 * https://blog.status.im/
 * https://wiki.status.im/Main_Page
 * https://wiki.status.im/Building_Status
