@@ -28,3 +28,4 @@ make run-ios
 * https://wiki.status.im/Building_Status
 * https://wiki.status.im/Make_A_DApp
 * https://wiki.status.im/Clojure_Style_Guide
+* https://github.com/totakke/clojure-style-guide/blob/ja/README.md
