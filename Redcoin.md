@@ -4,10 +4,11 @@
 
 ライトコインベース
 
-tip platformとか作ってる
+tip platformとか作ってるっぽいね
 
 ## link
 
 * https://www.reddcointalk.org/
 * https://github.com/reddcoin-project
 * https://reddcoin.com/
+* http://live.reddcoin.com/
