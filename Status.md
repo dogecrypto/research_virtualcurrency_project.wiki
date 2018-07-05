@@ -4,6 +4,8 @@ Clojure利用
 
 Bountyとかもあり
 
+オープンソースが豊富なので、ethereumベースのアプリ作りたい時とかに役に立ちそう
+
 ```
 Browse, chat and make payments securely on the decentralized web.
 ```
