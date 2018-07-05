@@ -8,3 +8,5 @@
 * https://medium.com/@jgarzik/bitcoin-is-being-hot-wired-for-settlement-a5beb1df223a
 
 * https://bitcrust.org/blog-incentive-shift-segwit
+
+* https://www.reddit.com/r/btc/comments/6rj5eb/where_is_bitcoin_cash_github/
