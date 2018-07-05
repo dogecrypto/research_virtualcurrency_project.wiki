@@ -8,6 +8,15 @@ Bountyとかもあり
 Browse, chat and make payments securely on the decentralized web.
 ```
 
+## ビルド方法
+
+```
+lein cljfmt check
+
+make setup
+make run-ios
+```
+
 ## link
 
 * https://status.im/
