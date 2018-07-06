@@ -13,6 +13,10 @@
 
 ## link
 
+* https://github.com/MyEtherWallet
+  * https://www.myetherwallet.com/
+  * ETHで一番有名っぽいウォレット
+
 * https://github.com/TrustWallet
   * ERC20の鉄板
   * test network対応してるのも良い GPL
