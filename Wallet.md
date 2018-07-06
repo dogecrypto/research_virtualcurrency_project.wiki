@@ -1,4 +1,18 @@
 ## 概要
 
+仮想通貨のwalletについてあれこれ
+
+## 作り方
+
+割と簡単で一行程度で作れるケースも多い
 
 ## link
+
+* https://github.com/TrustWallet
+  * ERC20の鉄板
+  * test network対応してるのも良い
+
+* https://github.com/ELTCOIN/eltwallet
+  * ETH20 wallet, react nativeなのがポイント高め
+  * 実装もまあまあわかりやすい
+
