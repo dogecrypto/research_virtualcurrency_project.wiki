@@ -14,3 +14,5 @@ testnet以外にmainnet対応しているところもあり
 * http://ethinvites.com/
 * https://faucet.spectrocoin.com/index.php
 * https://faucet.xpcoin.io/
+
+* https://rddfaucets.info/adblock
