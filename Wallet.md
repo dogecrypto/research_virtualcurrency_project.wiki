@@ -40,3 +40,5 @@
   * https://github.com/wavesplatform/WavesGUI
 
 * https://github.com/bitpay/copay
+
+* https://github.com/nebulasio/web-wallet
