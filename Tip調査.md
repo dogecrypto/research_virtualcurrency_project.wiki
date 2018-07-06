@@ -30,3 +30,6 @@ reddit上のtip botは結構あるね。
 * https://digitaltipjar.com/
 
 * https://github.com/search?utf8=%E2%9C%93&q=tip+bot&type=
+
+* https://github.com/MSFTserver/TipBot
+  * discord tip bot
