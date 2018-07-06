@@ -27,3 +27,4 @@ reddit上のtip botは結構あるね。
   * わりと参考になりそう
 
 * https://github.com/lionheart/TipJarViewController
+* https://digitaltipjar.com/
