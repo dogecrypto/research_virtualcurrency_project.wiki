@@ -33,3 +33,5 @@ reddit上のtip botは結構あるね。
 
 * https://github.com/MSFTserver/TipBot
   * discord tip bot
+
+* https://github.com/search?q=tipbot
