@@ -10,7 +10,7 @@
 
 * https://github.com/TrustWallet
   * ERC20の鉄板
-  * test network対応してるのも良い
+  * test network対応してるのも良い GPL
 
 * https://github.com/ELTCOIN/eltwallet
   * ETH20 wallet, react nativeなのがポイント高め
