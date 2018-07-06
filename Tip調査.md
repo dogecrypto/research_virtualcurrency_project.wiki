@@ -9,3 +9,5 @@ reddit上のtip botは結構あるね。
 ## link
 
 * https://www.xrptipbot.com/
+
+* https://askmona.org/
