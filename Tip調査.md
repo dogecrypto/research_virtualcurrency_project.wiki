@@ -20,6 +20,7 @@ reddit上のtip botは結構あるね。
 
 * https://www.reddit.com/r/TipJarBot/
 * https://www.reddit.com/r/reddCoin/
+* https://github.com/topics/tipping
 
 * https://github.com/shredding/stellar-bot
   * redditかtwitterで使える
