@@ -6,6 +6,10 @@ reddit上のtip botは結構あるね。
 
 あとは、mona(askmona),xrp,adaあたりもある感じ。
 
+## 記事
+
+* https://www.lumenauts.com/tutorials/how-to-tip-with-the-stellar-subreddit-tipping-bot
+
 ## link
 
 * https://www.xrptipbot.com/
@@ -16,3 +20,6 @@ reddit上のtip botは結構あるね。
 
 * https://www.reddit.com/r/TipJarBot/
 * https://www.reddit.com/r/reddCoin/
+
+* https://github.com/shredding/stellar-bot
+  * redditかtwitterで使える
