@@ -38,3 +38,5 @@
 
 * https://github.com/wavesplatform
   * https://github.com/wavesplatform/WavesGUI
+
+* https://github.com/bitpay/copay
