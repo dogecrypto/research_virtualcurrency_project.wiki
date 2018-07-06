@@ -21,3 +21,12 @@
   * ETH20 wallet, react nativeなのがポイント高め
   * 実装もまあまあわかりやすい
 
+* https://github.com/KyberNetwork/KyberWallet
+  * MIT
+  * ledger, trezorあたりまで対応している
+  * web wallet
+
+* https://github.com/toshiapp
+  * ETH20
+  * GPL
+
