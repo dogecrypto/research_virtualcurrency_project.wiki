@@ -25,3 +25,5 @@ reddit上のtip botは結構あるね。
 * https://github.com/shredding/stellar-bot
   * redditかtwitterで使える
   * わりと参考になりそう
+
+* https://github.com/lionheart/TipJarViewController
