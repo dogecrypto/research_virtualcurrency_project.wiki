@@ -1,6 +1,6 @@
 ## 概要
 
-投げ銭(tip)に関する調査
+投げ銭(tip)に関する調査、tipjar
 
 reddit上のtip botは結構あるね。
 
