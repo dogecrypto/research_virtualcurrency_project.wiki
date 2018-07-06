@@ -37,3 +37,5 @@ reddit上のtip botは結構あるね。
 * https://github.com/search?q=tipbot
 
 * https://github.com/mniip/Doger
+
+* https://github.com/WietseWind/xrptipbot
