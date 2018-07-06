@@ -35,3 +35,5 @@ reddit上のtip botは結構あるね。
   * discord tip bot
 
 * https://github.com/search?q=tipbot
+
+* https://github.com/mniip/Doger
