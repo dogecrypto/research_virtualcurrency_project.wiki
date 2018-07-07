@@ -69,3 +69,5 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 
 * https://github.com/Airbitz/edge-react-gui
   * react-native wallet
+  * litecoin, bitcoin, ethereum対応
+  * あまり調査してないがなかなかよさげ
