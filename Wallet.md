@@ -50,3 +50,5 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 * https://github.com/ethereum/meteor-dapp-wallet
 
 * https://github.com/lightninglabs/lightning-app
+
+* https://github.com/ConsenSys/eth-lightwallet
