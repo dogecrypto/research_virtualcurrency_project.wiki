@@ -2,6 +2,8 @@
 
 仮想通貨のwalletについてあれこれ
 
+electronあたり使ってるところがとても多い。iOS, Android対応もjsコードメイン。
+
 ## アプリ
 
 * multi対応は
