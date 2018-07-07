@@ -50,7 +50,8 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 * https://github.com/ethereum/meteor-dapp-wallet
 
 * https://github.com/MyCryptoHQ/MyCrypto
-  * react redux electron
+  * react redux electron, typescript
+  * typescript利用した実装例として良さげ
 
 * https://github.com/lightninglabs/lightning-app
 
