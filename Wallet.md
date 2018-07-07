@@ -46,3 +46,5 @@
 * https://github.com/nebulasio/web-wallet
 
 * https://github.com/ethereum/meteor-dapp-wallet
+
+* https://github.com/lightninglabs/lightning-app
