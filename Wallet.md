@@ -4,6 +4,8 @@
 
 electronあたり使ってるところがとても多い。iOS, Android対応もjsコードメイン。
 
+シンプルなウォレットが少ない
+
 ## アプリ
 
 * multi対応は
@@ -31,6 +33,7 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 
 * https://github.com/ELTCOIN/eltwallet
   * ETH20 wallet, react nativeなのがポイント高め
+  * シンプル実装
   * 実装もまあまあわかりやすい
 
 * https://github.com/KyberNetwork/KyberWallet
@@ -75,3 +78,13 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 * https://github.com/ArkEcosystem/mobile-wallet.git
 
 * https://github.com/secret-tech/frontend-moon-wallet
+
+* https://github.com/manuelsc/Lunary-Ethereum-Wallet
+
+* https://github.com/coinapp-io/desktop.git
+
+* https://github.com/iotaledger/wallet
+
+* https://github.com/ethereum/meteor-dapp-wallet
+
+* https://github.com/OutCast3k/coinbin
