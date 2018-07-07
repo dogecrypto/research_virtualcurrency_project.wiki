@@ -13,6 +13,12 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 
 割と簡単で一行程度で作れるケースも多い
 
+## project
+
+## library
+
+* https://github.com/marcuswestin/store.js
+
 ## link
 
 * https://github.com/MyEtherWallet
