@@ -73,3 +73,5 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
   * あまり調査してないがなかなかよさげ
 
 * https://github.com/ArkEcosystem/mobile-wallet.git
+
+* https://github.com/secret-tech/frontend-moon-wallet
