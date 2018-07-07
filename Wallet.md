@@ -41,6 +41,7 @@
 
 * https://github.com/bitpay/copay
   * web, ios, androidなどなど対応している
+  * bitcoinだとオススメかな
 
 * https://github.com/nebulasio/web-wallet
 
