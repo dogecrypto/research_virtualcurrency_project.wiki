@@ -66,3 +66,6 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
   
 * https://github.com/ethereumjs/ethereumjs-wallet
   * ether js library
+
+* https://github.com/Airbitz/edge-react-gui
+  * react-native wallet
