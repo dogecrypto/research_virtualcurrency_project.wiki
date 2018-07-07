@@ -71,3 +71,5 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
   * react-native wallet
   * litecoin, bitcoin, ethereum対応
   * あまり調査してないがなかなかよさげ
+
+* https://github.com/ArkEcosystem/mobile-wallet.git
