@@ -40,5 +40,7 @@
   * https://github.com/wavesplatform/WavesGUI
 
 * https://github.com/bitpay/copay
+  * web, ios, androidなどなど対応している
 
 * https://github.com/nebulasio/web-wallet
+
