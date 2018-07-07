@@ -6,6 +6,14 @@ reddit上のtip botは結構あるね。
 
 あとは、mona(askmona),xrp,adaあたりもある感じ。
 
+## サービス
+
+### 汎用
+
+### twitter
+
+### reddit
+
 ## 記事
 
 * https://www.lumenauts.com/tutorials/how-to-tip-with-the-stellar-subreddit-tipping-bot
