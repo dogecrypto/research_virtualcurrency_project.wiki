@@ -58,3 +58,5 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 
 * https://github.com/ConsenSys/eth-lightwallet
   
+* https://github.com/ethereumjs/ethereumjs-wallet
+  * ether js library
