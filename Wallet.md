@@ -51,7 +51,7 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 
 * https://github.com/MyCryptoHQ/MyCrypto
   * react redux electron, typescript, redux, redux-saga
-  * typescript利用した実装例として良さげ
+  * typescript利用した実装例として良さげ、typescript + reduxの例としても
   * ただ、コードの量も結構多い
 
 * https://github.com/lightninglabs/lightning-app
