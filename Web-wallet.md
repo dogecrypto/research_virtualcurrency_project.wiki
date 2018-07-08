@@ -16,6 +16,11 @@
   * https://github.com/MyEtherWallet/docker-geth-lb
     * docker
 
+* https://github.com/ArkEcosystem/desktop-wallet
+  * 調査中
+
+* https://github.com/Musicoin/desktop
+
 ## その他関連プロジェクト
 
 * https://tokenbalance.com/
