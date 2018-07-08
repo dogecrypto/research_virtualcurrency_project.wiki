@@ -17,6 +17,9 @@
 * https://etherscan.io/
 * https://www.etherchain.org/
   * https://github.com/gobitfly/etherchain-light
+  * https://light.etherchain.org/
+  * https://github.com/gobitfly/erc20-explorer
+  * https://gnt.etherchain.org/
 * https://ethplorer.io/
   * https://github.com/EverexIO/Ethplorer
 
