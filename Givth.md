@@ -2,6 +2,8 @@
 
 dappっぽい
 
+ethereumのdonationできるみたい？
+
 ## link
 
 * https://github.com/Giveth/
