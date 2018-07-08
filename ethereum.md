@@ -16,6 +16,7 @@ https://wiki.parity.io/Private-development-chain.html
 #### link
 
 * https://wiki.parity.io/Configuring-Parity
+* https://wiki.parity.io/
 
 ### geth
 
