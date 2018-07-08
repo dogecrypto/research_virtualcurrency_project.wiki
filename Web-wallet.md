@@ -59,7 +59,8 @@ Ethereumベースのもっとあったような？
 * https://github.com/MyEtherWallet/
   * 有名なether wallet
   * 独自のgeth, apiあるんね
-  * vue
+  * vue version
+  * https://github.com/kvhnuke/etherwallet
   * react → vue
   * https://www.myetherapi.com/
   * https://github.com/MyEtherWallet/myetherapi
