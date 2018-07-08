@@ -44,5 +44,8 @@
   * よさそう？
   * 動くね
   * "rpcUrl" : "http://127.0.0.1:8545" に設定必要だけど
+  * `ganache-cli --port=8545`
+  * `geth --rpc --rpccorsdomain "http://127.0.0.1:8000"`
+  * OK, done
 
 ### bitcoin
