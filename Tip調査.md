@@ -40,6 +40,10 @@ mona, xrp, etherあたりあった記憶
 
 ### stella
 
+### reddcoin
+
+https://github.com/samgos/reddbot-telegram
+
 ### mona
 
 * 基本過疎りつつあるね
@@ -50,6 +54,8 @@ mona, xrp, etherあたりあった記憶
 
 * https://qiita.com/amachino/items/70df7cd9eddca0eb0f5d
   * 過疎ってる？
+
+* https://forum.ethereumclassic.org/t/ethereum-classic-tip-bot-telegram/314
 
 ## link
 
