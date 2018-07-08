@@ -42,5 +42,7 @@
 
 * https://github.com/ethnamed/eth-explorer
   * よさそう？
+  * 動くね
+  * "rpcUrl" : "http://127.0.0.1:8545" に設定必要だけど
 
 ### bitcoin
