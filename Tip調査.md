@@ -26,9 +26,17 @@ twitterは規制が厳しいっぽい？
 
 * https://askmona.org/
 
-## 言語
+## 仮想通貨
+
+### xrp
+
+### iota
+
+### stella
 
 ### mona
+
+* 基本過疎りつつあるね
 
 ## 記事
 
