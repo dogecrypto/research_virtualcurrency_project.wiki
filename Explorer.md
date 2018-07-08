@@ -48,5 +48,6 @@
   * `geth --rpc --rpccorsdomain "http://127.0.0.1:8000"`
   * OK, done
   * 実際にtrffleで試してみる
+  * truffle migrateの結果把握できる
 
 ### bitcoin
