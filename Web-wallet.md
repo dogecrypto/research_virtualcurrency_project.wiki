@@ -1,6 +1,7 @@
 ## wallet関連
 
 * https://github.com/bitpay/copay
+  * https://github.com/bitpay/bitcore-wallet-service
   * web, ios, androidなど対応、electron
   * Bitcoin, bitcoincash
   * typescript
