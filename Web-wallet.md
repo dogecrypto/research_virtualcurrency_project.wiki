@@ -44,6 +44,8 @@ Ethereumベースのもっとあったような？
   * typescript, react, redux
   * ethereumならこれベースがいいかな
   * ethereum
+  * mewのフォークっぽい
+  * https://crypto.review/wallets/myetherwallet-vs-mycrypto/
   * MIT
 
 * https://github.com/MyEtherWallet/
