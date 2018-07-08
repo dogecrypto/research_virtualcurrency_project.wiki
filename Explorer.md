@@ -8,7 +8,7 @@
 ### all genre
 
 * https://www.cryptocompare.com/
-  * レビューとかもあって良い
+  * walletのレビューとかもあって良い
 * https://coinmarketcap.com/
 * https://www.coingecko.com/en
 
