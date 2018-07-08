@@ -32,6 +32,8 @@ mona, xrp, etherあたりあった記憶
 
 ### xrp
 
+### ethe
+
 ### doge 
 
 ### iota
@@ -46,7 +48,7 @@ mona, xrp, etherあたりあった記憶
 
 * https://www.lumenauts.com/tutorials/how-to-tip-with-the-stellar-subreddit-tipping-bot
 
-
+* https://qiita.com/amachino/items/70df7cd9eddca0eb0f5d
 
 ## link
 
