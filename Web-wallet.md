@@ -10,6 +10,10 @@
   * これベースでよくない？
   * MIT
 
+* https://github.com/KyberNetwork/KyberWallet
+  * Ethereum
+  * web wallet
+
 * https://github.com/getcanoe/canoe
   * copayベースのウォレット
 
