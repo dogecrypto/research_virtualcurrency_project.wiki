@@ -9,6 +9,9 @@
   * 13580 commit以上
   * MIT
 
+* https://github.com/getcanoe/canoe
+  * copayベースのウォレット
+
 * https://github.com/coinapp-io/desktop
   * https://github.com/MyEtherWallet/ethereum-lists/blob/master/tokens/tokens-eth.json
   * eth, btc, ltcウォレット
