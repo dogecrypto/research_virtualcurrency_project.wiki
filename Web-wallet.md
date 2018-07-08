@@ -18,6 +18,10 @@ Ethereumベースのもっとあったような？
   * Ethereum
   * web wallet
 
+* https://github.com/Bitcoin-com/Wallet
+  * copayのfork
+  * 公式もかよ
+
 * https://github.com/getcanoe/canoe
   * copayベースのウォレット
 
@@ -28,6 +32,10 @@ Ethereumベースのもっとあったような？
   * https://coinapp.io/
     * 利用ライブラリなどの説明
   * https://github.com/coinapp-io/desktop
+
+* https://github.com/kvhnuke/etherwallet
+  * MIT
+  * ethereum
 
 * https://github.com/MyEtherWallet/
   * 有名なether wallet
