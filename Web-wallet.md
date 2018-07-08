@@ -5,6 +5,7 @@
   * Bitcoin, bitcoincash
   * typescript
   * 結構良い、きちんと動く
+  * MIT
 
 * https://github.com/coinapp-io/desktop
   * https://github.com/MyEtherWallet/ethereum-lists/blob/master/tokens/tokens-eth.json
