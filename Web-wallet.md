@@ -2,6 +2,7 @@
 
 * https://github.com/bitpay/copay
   * web, ios, androidなど対応、electron
+  * Bitcoin, bitcoincash
   * typescript
   * 結構良い
 
