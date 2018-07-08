@@ -23,6 +23,9 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 
 ## link
 
+* https://www.cryptocompare.com/wallets/#/overview
+  * こっから探すといいかも
+
 * https://github.com/MyEtherWallet
   * https://www.myetherwallet.com/
   * ETHで一番有名っぽいウォレット
@@ -44,6 +47,8 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 * https://github.com/toshiapp
   * ETH20
   * GPL
+
+* https://github.com/blockchain/My-Wallet-V3-Frontend
 
 * https://github.com/MyEtherWallet/docker-geth-lb
 
