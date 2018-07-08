@@ -16,7 +16,6 @@
   * https://github.com/MyEtherWallet/docker-geth-lb
     * docker
 
-
 ## その他関連プロジェクト
 
 * https://tokenbalance.com/
@@ -24,5 +23,8 @@
   * https://github.com/hunterlong/tokenbalance
 
 * https://iancoleman.io/
+
+* https://github.com/gnosis/MultiSigWallet
+  * multisig
 
 ## library
