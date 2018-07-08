@@ -38,7 +38,9 @@ Ethereumベースのもっとあったような？
   * ethereum
 
 * https://github.com/MyCryptoHQ/MyCrypto.git
-  * eth, MIT
+  * typescript, react, redux
+  * ethereum
+  * MIT
 
 * https://github.com/MyEtherWallet/
   * 有名なether wallet
