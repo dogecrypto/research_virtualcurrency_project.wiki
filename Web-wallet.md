@@ -46,6 +46,7 @@ Ethereumベースのもっとあったような？
   * ethereum
   * mewのフォークっぽい
   * https://crypto.review/wallets/myetherwallet-vs-mycrypto/
+  * https://shapeshift.io/ (swap)
   * MIT
 
 * https://github.com/MyEtherWallet/
@@ -56,6 +57,7 @@ Ethereumベースのもっとあったような？
   * https://www.myetherapi.com/
   * https://github.com/MyEtherWallet/myetherapi
   * https://github.com/topics/myetherwallet
+  * https://kyber.network/swap (swap kyber)
   * https://github.com/MyEtherWallet/docker-geth-lb
     * docker
 
