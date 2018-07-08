@@ -8,15 +8,33 @@ reddit上のtip botは結構あるね。
 
 ## サービス
 
+mona, xrp, etherあたりあった記憶
+
 ### 汎用
 
 ### twitter
 
+twitterは規制が厳しいっぽい？
+
+
+* https://github.com/palon7/tipmona
+* https://twitter.com/tipmona
+
 ### reddit
+
+### その他
+
+* https://askmona.org/
+
+## 言語
+
+### mona
 
 ## 記事
 
 * https://www.lumenauts.com/tutorials/how-to-tip-with-the-stellar-subreddit-tipping-bot
+
+
 
 ## link
 
