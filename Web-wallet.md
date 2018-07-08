@@ -5,6 +5,7 @@
   * Bitcoin, bitcoincash
   * typescript
   * 結構良い、きちんと動く
+  * 13580 commit以上
   * MIT
 
 * https://github.com/coinapp-io/desktop
