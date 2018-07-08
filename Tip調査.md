@@ -37,6 +37,9 @@ mona, xrp, etherあたりあった記憶
 
 ### xrp
 
+* https://www.xrptipbot.com/
+
+
 ### eth
 
 ### doge 
