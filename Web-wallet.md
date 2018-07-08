@@ -4,7 +4,7 @@
   * web, ios, androidなど対応、electron
   * Bitcoin, bitcoincash
   * typescript
-  * 結構良い
+  * 結構良い、きちんと動く
 
 * https://github.com/coinapp-io/desktop
   * https://github.com/MyEtherWallet/ethereum-lists/blob/master/tokens/tokens-eth.json
