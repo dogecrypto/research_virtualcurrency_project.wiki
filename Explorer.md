@@ -24,4 +24,7 @@
   * https://github.com/EverexIO/Ethplorer
 
 
+* https://github.com/sthnaqvi/explorer
+* https://github.com/etherparty/explorer
+
 ### bitcoin
