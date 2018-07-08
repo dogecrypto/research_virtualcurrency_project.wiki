@@ -1,5 +1,7 @@
 ## 概要
 
+TODO: research_ethereumに移動
+
 ## client
 
 ### parity
