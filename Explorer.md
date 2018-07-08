@@ -21,10 +21,11 @@
 * https://etherscan.io/
 * https://www.etherchain.org/
   * https://github.com/gobitfly/etherchain-light
+  * docker対応、良さげ
   * https://light.etherchain.org/
   * https://github.com/gobitfly/erc20-explorer
   * https://gnt.etherchain.org/
-  * これがよさげかな？
+
 * https://ethplorer.io/
   * https://github.com/EverexIO/Ethplorer
 
