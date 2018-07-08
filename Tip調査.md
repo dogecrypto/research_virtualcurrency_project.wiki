@@ -49,6 +49,9 @@ mona, xrp, etherあたりあった記憶
 
 ### iota
 
+* https://github.com/normpad/iotatipbot
+
+
 ### stellar
 
 ### reddcoin
