@@ -10,6 +10,11 @@
 parity --config dev
 ```
 
+therchain-lightを使う場合
+
+```
+parity --chain=<yourchain> --tracing=on --fat-db=on --pruning=archive
+```
 
 https://wiki.parity.io/Private-development-chain.html
 
