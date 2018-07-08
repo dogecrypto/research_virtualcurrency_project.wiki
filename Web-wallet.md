@@ -9,6 +9,9 @@
 
 * https://github.com/MyEtherWallet/
   * 有名なether wallet
+  * 独自のgeth, apiあるんね
+  * https://www.myetherapi.com/
+  * https://github.com/MyEtherWallet/myetherapi
 
 
 ## その他関連プロジェクト
