@@ -40,6 +40,9 @@ Ethereumベースのもっとあったような？
   * https://github.com/MyEtherWallet/docker-geth-lb
     * docker
 
+* https://github.com/wavesplatform/WavesGUI
+  * waves multi wallet
+
 * https://github.com/ArkEcosystem/desktop-wallet
   * 調査中
 
