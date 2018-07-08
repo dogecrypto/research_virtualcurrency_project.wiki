@@ -83,6 +83,7 @@ Ethereumベースのもっとあったような？
 * https://github.com/gnosis/MultiSigWallet
   * multisig
 
+* https://github.com/MetaMask
 ## library
 
 * https://github.com/ethers-io/ethers.js/
