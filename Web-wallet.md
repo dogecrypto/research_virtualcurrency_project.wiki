@@ -7,6 +7,7 @@
   * typescript
   * 結構良い、きちんと動く
   * 13580 commit以上
+  * これベースでよくない？
   * MIT
 
 * https://github.com/getcanoe/canoe
