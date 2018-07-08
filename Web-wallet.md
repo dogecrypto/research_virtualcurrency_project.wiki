@@ -15,6 +15,13 @@ Ethereumベースのもっとあったような？
   * cordva
   * MIT
 
+* https://github.com/blockchain/blockchain-wallet-v4-frontend
+  * multi wallet?
+  * 鋭意開発中
+  * exchangeもある
+  * react redux
+  * 結構複雑
+
 * https://github.com/KyberNetwork/KyberWallet
   * Ethereum
   * web wallet
