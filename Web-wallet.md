@@ -1,3 +1,7 @@
+## 概要
+
+Ethereumベースのもっとあったような？
+
 ## wallet関連
 
 * https://github.com/bitpay/copay
