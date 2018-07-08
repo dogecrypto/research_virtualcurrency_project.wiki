@@ -1,11 +1,17 @@
 ## wallet関連
 
+* https://github.com/bitpay/copay
+  * web, ios, androidなど対応、electron
+  * typescript
+  * 結構良い
+
 * https://github.com/coinapp-io/desktop
   * https://github.com/MyEtherWallet/ethereum-lists/blob/master/tokens/tokens-eth.json
   * eth, btc, ltcウォレット
   * testnet support
   * https://coinapp.io/
     * 利用ライブラリなどの説明
+  * https://github.com/coinapp-io/desktop
 
 * https://github.com/MyEtherWallet/
   * 有名なether wallet
