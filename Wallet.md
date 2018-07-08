@@ -6,6 +6,8 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 
 シンプルなウォレットが少ない
 
+* https://www.cryptocompare.com/wallets/#/overview から探すとよい
+
 ## アプリ
 
 * multi対応は
