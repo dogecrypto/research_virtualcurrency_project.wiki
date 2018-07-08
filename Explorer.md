@@ -49,5 +49,6 @@
   * OK, done
   * 実際にtrffleで試してみる
   * truffle migrateの結果把握できる
+  * ソース把握するのもいいかもしれない
 
 ### bitcoin
