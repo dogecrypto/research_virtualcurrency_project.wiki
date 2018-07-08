@@ -5,7 +5,7 @@
   * eth, btc, ltcウォレット
   * testnet support
   * https://coinapp.io/
-    * 利用ライブラリ
+    * 利用ライブラリなどの説明
 
 * https://github.com/MyEtherWallet/
   * 有名なether wallet
