@@ -4,11 +4,11 @@
 
 reddit上のtip botは結構あるね。
 
-あとは、mona(askmona),xrp,adaあたりもある感じ。
+あとは、言語的にはxrp, ada, iota, eth, doge, mona(askmona)あたりもある感じ。
 
 ## サービス
 
-mona, xrp, etherあたりあった記憶
+
 
 ### 汎用
 
@@ -28,7 +28,11 @@ twitterは規制が厳しいっぽい？
 
 ## 仮想通貨
 
+mona, xrp, etherあたりあった記憶
+
 ### xrp
+
+### doge 
 
 ### iota
 
