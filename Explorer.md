@@ -38,5 +38,9 @@
   * `geth --rpc --rpcaddr localhost --rpcport 8545 --rpcapi "web3,eth" --rpccorsdomain "http://localhost:8000"`
   * rpccorsdomain設定必要
   * parity, ganache-cliでの利用も検討
+  * いや、連携はできてなかった
+
+* https://github.com/ethnamed/eth-explorer
+  * よさそう？
 
 ### bitcoin
