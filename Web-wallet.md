@@ -12,6 +12,7 @@ Ethereumベースのもっとあったような？
   * 結構良い、きちんと動く
   * 13580 commit以上
   * これベースでよくない？
+  * cordva
   * MIT
 
 * https://github.com/KyberNetwork/KyberWallet
@@ -34,11 +35,14 @@ Ethereumベースのもっとあったような？
   * https://github.com/coinapp-io/desktop
 
 * https://github.com/kvhnuke/etherwallet
+  * js
+  * 昔からあったっぽく実装もやや古め？
   * MIT
   * ethereum
 
 * https://github.com/MyCryptoHQ/MyCrypto.git
   * typescript, react, redux
+  * ethereumならこれベースがいいかな
   * ethereum
   * MIT
 
