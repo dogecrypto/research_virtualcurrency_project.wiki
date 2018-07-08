@@ -47,5 +47,6 @@
   * `ganache-cli --port=8545`
   * `geth --rpc --rpccorsdomain "http://127.0.0.1:8000"`
   * OK, done
+  * 実際にtrffleで試してみる
 
 ### bitcoin
