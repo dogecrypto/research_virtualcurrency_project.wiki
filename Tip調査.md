@@ -41,6 +41,9 @@ mona, xrp, etherあたりあった記憶
 
 ### doge 
 
+* https://sodogetip.xyz/
+  * わりと最近
+
 * https://github.com/mohland/dogetipbot
   * 古い
 
