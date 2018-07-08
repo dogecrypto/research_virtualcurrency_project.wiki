@@ -2,11 +2,30 @@
 
 ## client
 
+### parity
+
+#### tips
+
+```
+parity --config dev
+```
+
+
+https://wiki.parity.io/Private-development-chain.html
+
+#### link
+
+* https://wiki.parity.io/Configuring-Parity
+
+### geth
+
 ### RPC
 
 * https://github.com/ethereum/wiki/wiki/JSON-RPC
 
-### web3
+### explorer
+
+## web3
 
 ## dapps
 
