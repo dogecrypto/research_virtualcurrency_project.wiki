@@ -5,7 +5,7 @@
 
 ## link
 
-### all genre
+### all
 
 * https://www.cryptocompare.com/
   * walletのレビューとかもあって良い
