@@ -65,6 +65,9 @@ Ethereumベースのもっとあったような？
 * https://github.com/ArkEcosystem/desktop-wallet
   * 調査中
 
+* https://github.com/nebulasio/web-wallet
+  * 作り方の解説あり
+
 * https://github.com/Musicoin/desktop
 
 ## その他関連プロジェクト
