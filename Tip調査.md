@@ -30,15 +30,23 @@ twitterは規制が厳しいっぽい？
 
 mona, xrp, etherあたりあった記憶
 
+### alt
+
+* https://github.com/vindimy/altcointip
+  * 古い
+
 ### xrp
 
-### ethe
+### eth
 
 ### doge 
 
+* https://github.com/mohland/dogetipbot
+  * 古い
+
 ### iota
 
-### stella
+### stellar
 
 ### reddcoin
 
