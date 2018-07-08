@@ -34,5 +34,8 @@
 * https://github.com/etherparty/explorer
 
 * https://github.com/carsenk/explorer
+  * これはきちんと動く
+  * `geth --rpc --rpcaddr localhost --rpcport 8545 --rpcapi "web3,eth" --rpccorsdomain "http://localhost:8000"`
+  * rpccorsdomain設定必要
 
 ### bitcoin
