@@ -57,6 +57,8 @@ mona, xrp, etherあたりあった記憶
 * https://github.com/shredding/stellar-bot
 * https://www.reddit.com/r/Stellar/comments/7vxazb/stellar_tip_bot_is_live_on_slack/
 * https://github.com/DnD-industries/stellar_tipping_bot
+* https://www.lumenauts.com/projects/stellar-subreddit-tipping-bot
+* https://www.lumenauts.com/tutorials/how-to-tip-with-the-lumen-twitter-tipping-bot
 
 ### reddcoin
 
