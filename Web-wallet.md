@@ -37,6 +37,9 @@ Ethereumベースのもっとあったような？
   * MIT
   * ethereum
 
+* https://github.com/MyCryptoHQ/MyCrypto.git
+  * eth, MIT
+
 * https://github.com/MyEtherWallet/
   * 有名なether wallet
   * 独自のgeth, apiあるんね
