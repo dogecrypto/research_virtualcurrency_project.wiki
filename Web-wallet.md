@@ -28,3 +28,8 @@
   * multisig
 
 ## library
+
+* https://github.com/ethers-io/ethers.js/
+* https://github.com/bitpay/insight.git
+* https://github.com/bitcoinjs/bitcoinjs-lib
+* https://github.com/bitcoinjs/bip39
