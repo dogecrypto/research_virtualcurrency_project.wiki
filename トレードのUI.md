@@ -34,3 +34,4 @@ js, typescriptでフィルター
 * tradingview
   * https://tradingview.com/
   * https://jp.tradingview.com/
+  * https://github.com/zlq4863947/tradingViewWikiCn
