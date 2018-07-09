@@ -87,8 +87,10 @@ https://github.com/samgos/reddbot-telegram
   * botの状態監視できるみたいな感じ？
   * discordでも動くみたい
   * https://github.com/MagnificentPako/botpress-discord
+  * https://botpress.io/
 
 * https://github.com/python-telegram-bot/python-telegram-bot
+
 
 ## 記事
 
