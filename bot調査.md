@@ -9,6 +9,7 @@ bot, chatbotあたりで検索
 * https://github.com/jakubroztocil/cointrol
   * bitcoin trading bot and UI
   * 便利そう
+  * python
 
 * https://github.com/botpress/botpress
   * js with dashboard
