@@ -6,6 +6,8 @@ js, typescriptでフィルター
 
 ## プロジェクト
 
+仮想通貨関連プロジェクト利用するのがいいな、bitshare, kyber, wavesあたり
+
 * https://github.com/jakubroztocil/cointrol
   * bot with dashboard
 
@@ -13,6 +15,7 @@ js, typescriptでフィルター
 
 * https://github.com/michaelgrosner/tribeca
   * docker, typescript, angular
+  * UIがいまいち
   * ひとまずこれ使うのありだな
   * 試してみる？
 
