@@ -93,6 +93,11 @@ https://github.com/samgos/reddbot-telegram
 
 * https://github.com/python-telegram-bot/python-telegram-bot
 
+* https://github.com/Yoctol/bottender
+  * js
+  * discord以外は大体対応しているかな
+
+* https://github.com/GetStoryline/awesome-bots
 
 ## 記事
 
