@@ -1,0 +1,12 @@
+## project
+
+bot, chatbotあたりで検索
+
+* https://github.com/topics/chatbot
+
+* https://github.com/jakubroztocil/cointrol
+  * bitcoin trading bot and UI
+  * 便利そう
+
+* https://github.com/botpress/botpress
+  * js with dashboard
