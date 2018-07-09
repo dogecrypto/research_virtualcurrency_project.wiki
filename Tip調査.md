@@ -110,6 +110,7 @@ https://github.com/samgos/reddbot-telegram
 
 * https://github.com/WietseWind/xrptipbot
   * phpで実装マン、実装はバックエンドだけで、フロントはnodum使ってる
+  * CMS作るのに便利なのかな？
   * https://nodum.io/
   * https://www.ably.io/
 
