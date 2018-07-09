@@ -115,3 +115,4 @@ https://github.com/samgos/reddbot-telegram
   * https://www.ably.io/
 
 * https://github.com/samgos/reddbot-telegram/blob/master/command.py
+  * 結構わかりやすい
