@@ -76,6 +76,10 @@ https://github.com/samgos/reddbot-telegram
 
 ## プロジェクト
 
+bot, tip, chatbotあたりで調べること
+
+* https://github.com/howdyai/botkit
+
 * https://github.com/Cog-Creators/Red-DiscordBot/
   * https://hub.docker.com/r/jonasbonno/discordbot/
 
