@@ -18,6 +18,7 @@ bot, chatbotあたりで検索
 * https://github.com/botpress/botpress
   * js with dashboard
   * これがいいかな、discordも別であるし　
+  * dashboardも便利そうだし
 
 * https://github.com/Cog-Creators/Red-DiscordBot
   * discord bot
