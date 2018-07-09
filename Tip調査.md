@@ -89,6 +89,7 @@ https://github.com/samgos/reddbot-telegram
   * googleやlinkedinでも使われてるっぽい？
   * https://github.com/MagnificentPako/botpress-discord
   * https://botpress.io/
+  * https://botpress.io/examples
 
 * https://github.com/python-telegram-bot/python-telegram-bot
 
