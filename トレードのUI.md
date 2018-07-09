@@ -20,6 +20,7 @@ js, typescriptでフィルター
   * かなり人気あり
   * backtestとかもできる
   * vuejs
+  * 6000 star
   * https://gekko.wizb.it/docs/installation/installing_gekko_using_docker.html
   * https://gekko.wizb.it/docs/extending/other_software.html
   * https://gekko.wizb.it/docs/internals/gekko_ui.html
