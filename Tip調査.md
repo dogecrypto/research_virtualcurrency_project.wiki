@@ -109,3 +109,5 @@ https://github.com/samgos/reddbot-telegram
 * https://github.com/mniip/Doger
 
 * https://github.com/WietseWind/xrptipbot
+
+* https://github.com/samgos/reddbot-telegram/blob/master/command.py
