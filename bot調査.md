@@ -1,3 +1,5 @@
+## botの作り方
+
 ## project
 
 bot, chatbotあたりで検索
@@ -10,3 +12,6 @@ bot, chatbotあたりで検索
 
 * https://github.com/botpress/botpress
   * js with dashboard
+
+* https://github.com/Cog-Creators/Red-DiscordBot
+  * discord bot
