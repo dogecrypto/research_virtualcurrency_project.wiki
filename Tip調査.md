@@ -71,6 +71,14 @@ https://github.com/samgos/reddbot-telegram
 
 * 基本過疎りつつあるね
 
+
+## プロジェクト
+
+* https://github.com/Cog-Creators/Red-DiscordBot/
+  * https://hub.docker.com/r/jonasbonno/discordbot/
+
+* https://github.com/topics/chatbot
+
 ## 記事
 
 * https://www.lumenauts.com/tutorials/how-to-tip-with-the-stellar-subreddit-tipping-bot
