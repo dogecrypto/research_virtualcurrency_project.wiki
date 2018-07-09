@@ -4,6 +4,8 @@
 
 ## link
 
+* https://coinmarketcap.com/exchanges/lykke-exchange/
+
 * https://github.com/LykkeCity/LykkeExchangeWeb
   * https://www.lykke.com/exchange
   * なんかうごかない
