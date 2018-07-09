@@ -86,6 +86,7 @@ https://github.com/samgos/reddbot-telegram
   * node
   * botの状態監視できるみたいな感じ？
   * discordでも動くみたい
+  * googleやlinkedinでも使われてるっぽい？
   * https://github.com/MagnificentPako/botpress-discord
   * https://botpress.io/
 
