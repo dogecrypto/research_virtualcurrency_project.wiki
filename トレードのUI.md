@@ -19,5 +19,7 @@ js, typescriptでフィルター
 * https://github.com/askmike/gekko
   * かなり人気あり
   * vuejs
+  * https://gekko.wizb.it/docs/extending/other_software.html
+  * https://gekko.wizb.it/docs/internals/gekko_ui.html
 
 * https://gekko.wizb.it/docs/extending/other_software.html
