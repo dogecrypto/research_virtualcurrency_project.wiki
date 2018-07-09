@@ -1,5 +1,7 @@
 ## botの作り方
 
+* herokuあたりにdeployするのが良さそう
+
 ## project
 
 bot, chatbotあたりで検索
