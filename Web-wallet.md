@@ -95,6 +95,11 @@ Ethereumベースのもっとあったような？
   * multisig
 
 * https://github.com/MetaMask
+
+* https://github.com/PaulLaux/eth-hot-wallet
+  * こんくらいがいいかな
+
+
 ## library
 
 * https://github.com/ethers-io/ethers.js/
