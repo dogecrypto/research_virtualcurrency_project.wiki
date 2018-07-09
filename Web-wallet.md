@@ -2,6 +2,8 @@
 
 Ethereumベースのもっとあったような？
 
+
+
 ## wallet関連
 
 * https://github.com/bitpay/copay
@@ -100,6 +102,8 @@ Ethereumベースのもっとあったような？
   * こんくらいがいいかな、理解するためには
   * React
 
+* https://github.com/cryptonomex/graphene-ui
+  * walletつきの取引所
 
 ## library
 
