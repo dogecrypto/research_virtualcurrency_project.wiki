@@ -53,6 +53,8 @@ Ethereumベースのもっとあったような？
   * ethereum
   * mewのフォークっぽい、いや違うか？
   * 実装はmewよりよさそう
+  * https://devcenter.heroku.com/articles/ssl-certificate-self
+  * herokuにあげるときはssl証明書作成する必要あり
   * https://crypto.review/wallets/myetherwallet-vs-mycrypto/
   * https://shapeshift.io/ (swap)
   * MIT
