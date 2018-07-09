@@ -1,8 +1,15 @@
 ## 概略
 
-trading ui, dashboardあたりで検索
+trade, trading ui, dashboard, exchangeあたりで検索
 
 ## プロジェクト
 
 * https://github.com/jakubroztocil/cointrol
   * bot with dashboard
+
+* https://github.com/rongierlach/react-trading-ui
+
+* https://github.com/michaelgrosner/tribeca
+  * docker, typescript, angular
+  * ひとまずこれ使うのありだな
+  * 試してみる？
