@@ -6,6 +6,7 @@
 
 bot, chatbotあたりで検索
 
+* http://botmasterai.com/documentation/latest/
 * https://github.com/GetStoryline/awesome-bots
 * https://github.com/topics/chatbot
 
