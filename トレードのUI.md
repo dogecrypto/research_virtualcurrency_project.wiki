@@ -2,6 +2,8 @@
 
 trade, trading ui, dashboard, exchange、stockあたりで検索
 
+js, typescriptでフィルター
+
 ## プロジェクト
 
 * https://github.com/jakubroztocil/cointrol
@@ -13,3 +15,5 @@ trade, trading ui, dashboard, exchange、stockあたりで検索
   * docker, typescript, angular
   * ひとまずこれ使うのありだな
   * 試してみる？
+
+* https://github.com/askmike/gekko
