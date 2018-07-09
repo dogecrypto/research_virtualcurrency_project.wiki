@@ -97,7 +97,8 @@ Ethereumベースのもっとあったような？
 * https://github.com/MetaMask
 
 * https://github.com/PaulLaux/eth-hot-wallet
-  * こんくらいがいいかな
+  * こんくらいがいいかな、理解するためには
+  * React
 
 
 ## library
