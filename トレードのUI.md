@@ -1,6 +1,6 @@
 ## 概略
 
-trade, trading ui, dashboard, exchange、stockあたりで検索
+trade, trading ui, dashboard, exchange、stock, cryptoあたりで検索
 
 js, typescriptでフィルター
 
