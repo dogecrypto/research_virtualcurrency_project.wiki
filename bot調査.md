@@ -6,6 +6,7 @@
 
 bot, chatbotあたりで検索
 
+* https://github.com/GetStoryline/awesome-bots
 * https://github.com/topics/chatbot
 
 * https://github.com/jakubroztocil/cointrol
@@ -18,8 +19,15 @@ bot, chatbotあたりで検索
 
 * https://github.com/Cog-Creators/Red-DiscordBot
   * discord bot
-  * カスタマイズはよくない？
+  * カスタマイズ性はよくない？
 
 * https://github.com/discordjs/discord.js
+
+* https://github.com/topics/discord
+
+* https://github.com/42wim/matterbridge
+
+* http://bot.gilbertgobbels.xyz/
+* https://github.com/GilbertGobbels/GAwesomeBot
 
 * https://github.com/Yoctol/bottender
