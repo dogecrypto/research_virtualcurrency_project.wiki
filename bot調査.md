@@ -15,3 +15,4 @@ bot, chatbotあたりで検索
 
 * https://github.com/Cog-Creators/Red-DiscordBot
   * discord bot
+  * カスタマイズはよくない？
