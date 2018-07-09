@@ -18,9 +18,10 @@ js, typescriptでフィルター
 
 * https://github.com/askmike/gekko
   * かなり人気あり
+  * backtestとかもできる
   * vuejs
+  * https://gekko.wizb.it/docs/installation/installing_gekko_using_docker.html
   * https://gekko.wizb.it/docs/extending/other_software.html
   * https://gekko.wizb.it/docs/internals/gekko_ui.html
   * https://gekko.wizb.it/docs/features/backtesting.html
-
-* https://gekko.wizb.it/docs/extending/other_software.html
+  * https://gekko.wizb.it/docs/extending/other_software.html
