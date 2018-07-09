@@ -109,6 +109,8 @@ https://github.com/samgos/reddbot-telegram
 * https://github.com/mniip/Doger
 
 * https://github.com/WietseWind/xrptipbot
-  * phpで実装マン
+  * phpで実装マン、実装はバックエンドだけで、フロントはnodum使ってる
+  * https://nodum.io/
+  * https://www.ably.io/
 
 * https://github.com/samgos/reddbot-telegram/blob/master/command.py
