@@ -6,6 +6,8 @@ reddit上のtip botは結構あるね。
 
 あとは、言語的にはxrp, ada, iota, eth, doge, mona(askmona)あたりもある感じ。
 
+bot調査でもある
+
 ## サービス
 
 
@@ -78,6 +80,15 @@ https://github.com/samgos/reddbot-telegram
   * https://hub.docker.com/r/jonasbonno/discordbot/
 
 * https://github.com/topics/chatbot
+  * chatbotで検索するといい？ bot?
+
+* https://github.com/botpress/botpress
+  * node
+  * botの状態監視できるみたいな感じ？
+  * discordでも動くみたい
+  * https://github.com/MagnificentPako/botpress-discord
+
+* https://github.com/python-telegram-bot/python-telegram-bot
 
 ## 記事
 
