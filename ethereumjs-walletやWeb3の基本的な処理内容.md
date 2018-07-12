@@ -120,27 +120,67 @@ privatekey, networkからWeb3インスタンスを作成する方法
 
 ### シンボル取得
 
+Ethereum
+
 ```javascript
 
 ```
+
+ERC20
 
 ### バランス取得
 
-```javascript
-
-```
-
-### decimal取得
+Ethereum
 
 ```javascript
+  static getEthBalance(adress) {
 
+    const web3 = new Web3(this.getWeb3HTTPProvider());
+
+    return new Promise((resolve, reject) => {
+      web3.eth.getBalance(address, (error, weiBalance) => {
+        if (error) {
+          reject(error);
+        }
+
+        const balance = weiBalance / Math.pow(10, 18);
+
+        AnalyticsUtils.trackEvent('Get ETH balance', {
+          balance,
+        });
+
+        resolve(balance);
+      });
+    });
+  }
 ```
 
-### トランザクション処理(トークン送信)
+ERC20
 
 ```javascript
+  static getERC20Balance(address, decimals) {
+    const web3 = new Web3(this.getWeb3HTTPProvider());
 
+    return new Promise((resolve, reject) => {
+      web3.eth
+        .contract(erc20Abi)
+        .at(address)
+        .balanceOf(walletAddress, (error, decimalsBalance) => {
+          if (error) {
+            reject(error);
+          }
+
+          const balance = decimalsBalance / Math.pow(10, decimals);
+
+          resolve(balance);
+        });
+    });
+  }
 ```
+
+### それ以外のERC20関連処理
+
+* 大体似てるので省略
 
 ## 外部APIの利用
 
