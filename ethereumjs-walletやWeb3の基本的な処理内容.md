@@ -134,10 +134,6 @@ Ethereum
 
         const balance = weiBalance / Math.pow(10, 18);
 
-        AnalyticsUtils.trackEvent('Get ETH balance', {
-          balance,
-        });
-
         resolve(balance);
       });
     });
