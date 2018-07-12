@@ -58,10 +58,8 @@ const wallet = EthereumJsWallet.fromPrivateKey(Buffer.from(privateKey, 'hex'));
 
 * 直接インポートする方法もあり
 
-import { erc20Abi } from './erc20Abi';
-
 ```
-
+import { erc20Abi } from './erc20Abi';
 ```
 
 ### Web3インスタンスの作成方法
