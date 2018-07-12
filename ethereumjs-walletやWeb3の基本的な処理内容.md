@@ -118,15 +118,6 @@ privatekey, networkからWeb3インスタンスを作成する方法
 
 ```
 
-### シンボル取得
-
-Ethereum
-
-```javascript
-
-```
-
-ERC20
 
 ### バランス取得
 
@@ -177,6 +168,17 @@ ERC20
     });
   }
 ```
+
+### シンボル取得
+
+Ethereum
+
+```javascript
+
+```
+
+ERC20
+
 
 ### それ以外のERC20関連処理
 
