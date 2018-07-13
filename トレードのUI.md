@@ -43,6 +43,11 @@ js, typescriptでフィルター
 
 * https://github.com/anandanand84/technicalindicators
 
+
+* https://github.com/onitsoft/nexchange-open-client-react
+  * https://github.com/onitsoft
+  * シンプルなUIでそこそこつかえる
+
 ## library
 
 * https://github.com/anandanand84/technicalindicators
