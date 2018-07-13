@@ -36,6 +36,8 @@ js, typescriptでフィルター
   * 結構昔のプロジェクト、UIは使えそう
   * http://etherex.github.io/etherex/#/
 
+* https://github.com/anandanand84/technicalindicators
+
 ## サービス
 
 * tradingview
