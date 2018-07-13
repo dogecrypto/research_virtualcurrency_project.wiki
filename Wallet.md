@@ -98,3 +98,6 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 
 * https://github.com/blockchain/My-Wallet-V3
   * 小規模ウォレット、こんくらいのが使いやすくていいかな
+
+* https://github.com/LedgerHQ/ledger-live-desktop
+  * ledger
