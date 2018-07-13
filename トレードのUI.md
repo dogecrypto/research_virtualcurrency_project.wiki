@@ -4,6 +4,9 @@ trade, trading ui, dashboard, exchange、stock, cryptoあたりで検索
 
 js, typescriptでフィルター
 
+- https://github.com/topics/stock-trading
+- https://github.com/topics/stock-market 
+
 ## プロジェクト
 
 仮想通貨関連プロジェクト利用するのがいいな、bitshare, kyber, wavesあたり
