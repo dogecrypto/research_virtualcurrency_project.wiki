@@ -2,6 +2,8 @@
 
 trade, trading ui, dashboard, exchange、stock, cryptoあたりで検索
 
+cryptocurrency trading platform 
+
 js, typescriptでフィルター
 
 - https://github.com/topics/stock-trading
