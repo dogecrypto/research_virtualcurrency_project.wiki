@@ -101,3 +101,5 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 
 * https://github.com/LedgerHQ/ledger-live-desktop
   * ledger
+
+* https://github.com/balance-io/balance-wallet
