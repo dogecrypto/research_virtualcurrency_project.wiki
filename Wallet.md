@@ -103,3 +103,4 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
   * ledger
 
 * https://github.com/balance-io/balance-wallet
+  * https://github.com/balance-io
