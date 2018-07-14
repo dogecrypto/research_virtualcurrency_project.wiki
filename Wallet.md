@@ -109,3 +109,7 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
   * 面白いプロジェクト多いね
 
 * https://github.com/WalletConnect
+
+* http://cryptoicons.co/
+  * コインアイコン
+  * 
