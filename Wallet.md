@@ -105,3 +105,5 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 * https://github.com/balance-io/balance-wallet
   * https://github.com/balance-io
   * https://balance.io/
+  * https://github.com/balance-io/balance-search-token
+  * 面白いプロジェクト多いね
