@@ -119,6 +119,8 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
 * https://github.com/mmick66/jswallet
   * わりとわかりやすい
 
+* https://github.com/voisine/breadwallet-ios
+
 ## 記事
 
 * https://medium.com/@michael.m/lets-create-a-secure-hd-bitcoin-wallet-in-electron-react-js-575032c42bf3
