@@ -117,6 +117,7 @@ electronあたり使ってるところがとても多い。iOS, Android対応も
   * コインアイコン
  
 * https://github.com/mmick66/jswallet
+  * わりとわかりやすい
 
 ## 記事
 
